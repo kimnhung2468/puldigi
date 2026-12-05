@@ -1,0 +1,7 @@
+{
+  "ghi_chu": "Anh noi that that cua chu dau tu, hien trong the can khi bam vao can. theo_can uu tien hon theo_loai. Moi anh: {\"anh\": \"img/noi-that-anh/ten-file.webp\", \"ten\": \"Phong khach\"}. Chi dung anh CDT (e-leaflet, sales kit). Danh sach rong thi the can khong hien muc Noi that.",
+  "nhan": "ảnh nội thất mẫu của chủ đầu tư",
+  "nguon": "Ảnh minh hoạ của chủ đầu tư",
+  "theo_loai": { "1BR": [], "1BR+": [], "2BR": [], "2BR+": [] },
+  "theo_can": {}
+}

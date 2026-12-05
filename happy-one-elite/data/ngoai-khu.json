@@ -1,0 +1,301 @@
+{
+ "ghi_chu": "Ngoại khu trong bán kính 5 km (đường chim bay từ ghim dự án), chia 6 nhóm. Điểm có toạ độ: Nominatim/OpenStreetMap, quãng đường và phút: OSRM ô tô. Điểm chỉ có cdt_phut: tên và số phút theo e-leaflet CĐT, chưa dò toạ độ. Chạy cong-cu/do-ngoai-khu.py trên máy có mạng để dò, rồi kiểm từng điểm (can_kiem).",
+ "ban_kinh_km": 5,
+ "ghim": {
+  "lat": 10.85816175797388,
+  "lon": 106.73986620030111
+ },
+ "nhom": [
+  {
+   "id": "truong",
+   "ten": "Trường học",
+   "mau": "#5aa9e6"
+  },
+  {
+   "id": "benh-vien",
+   "ten": "Bệnh viện",
+   "mau": "#e8705f"
+  },
+  {
+   "id": "tttm",
+   "ten": "Trung tâm thương mại",
+   "mau": "#f2b134"
+  },
+  {
+   "id": "cong-vien",
+   "ten": "Công viên, vui chơi",
+   "mau": "#6cc08b"
+  },
+  {
+   "id": "cho",
+   "ten": "Chợ, siêu thị",
+   "mau": "#c98a4b"
+  },
+  {
+   "id": "hanh-chinh",
+   "ten": "Hành chính",
+   "mau": "#8a94a8"
+  }
+ ],
+ "diem": [
+  {
+   "id": "th-tam-binh",
+   "ten": "Tiểu học Tam Bình",
+   "nhom": "truong",
+   "lon": 106.7379239,
+   "lat": 10.8685968,
+   "thang_km": 1.18,
+   "km": 1.8,
+   "phut": 4,
+   "cdt_phut": 7,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "th-tam-binh",
+   "phut_osrm": 2
+  },
+  {
+   "id": "thcs-tam-binh",
+   "ten": "THCS Tam Bình",
+   "nhom": "truong",
+   "lon": 106.7349084,
+   "lat": 10.8661737,
+   "thang_km": 1.04,
+   "km": 2.3,
+   "phut": 5,
+   "cdt_phut": 5,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "thcs-tam-binh",
+   "phut_osrm": 3
+  },
+  {
+   "id": "thpt-nguyen-huu-huan",
+   "ten": "THPT Nguyễn Hữu Huân",
+   "nhom": "truong",
+   "lon": 106.7679983,
+   "lat": 10.8485575,
+   "thang_km": 3.25,
+   "km": 4.2,
+   "phut": 9,
+   "cdt_phut": 7,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "thpt-nguyen-huu-huan",
+   "phut_osrm": 5
+  },
+  {
+   "id": "thcs-ngo-chi-quoc",
+   "ten": "THCS Ngô Chí Quốc",
+   "nhom": "truong",
+   "cdt_phut": 7,
+   "tim": [
+    "Trường THCS Ngô Chí Quốc, Thủ Đức"
+   ]
+  },
+  {
+   "id": "thpt-tam-phu",
+   "ten": "THPT Tam Phú",
+   "nhom": "truong",
+   "cdt_phut": 3,
+   "tim": [
+    "Trường THPT Tam Phú, Thủ Đức"
+   ]
+  },
+  {
+   "id": "dh-cong-nghe-ky-thuat",
+   "ten": "ĐH Công nghệ Kĩ thuật TPHCM",
+   "nhom": "truong",
+   "cdt_phut": 5,
+   "tim": [
+    "Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh",
+    "Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh"
+   ]
+  },
+  {
+   "id": "dh-luat",
+   "ten": "ĐH Luật TPHCM",
+   "nhom": "truong",
+   "cdt_phut": 10,
+   "tim": [
+    "Trường Đại học Luật Thành phố Hồ Chí Minh Thủ Đức"
+   ]
+  },
+  {
+   "id": "bv-thu-duc",
+   "ten": "Bệnh viện Thủ Đức",
+   "nhom": "benh-vien",
+   "lon": 106.7457474,
+   "lat": 10.8630552,
+   "thang_km": 0.84,
+   "km": 1.0,
+   "phut": 2,
+   "cdt_phut": 3,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "bv-thu-duc",
+   "phut_osrm": 1
+  },
+  {
+   "id": "bv-hanh-phuc",
+   "ten": "Bệnh viện Quốc tế Hạnh Phúc",
+   "nhom": "benh-vien",
+   "lon": 106.7142867,
+   "lat": 10.8678802,
+   "thang_km": 3.0,
+   "km": 6.9,
+   "phut": 14,
+   "cdt_phut": 14,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "bv-hanh-phuc",
+   "phut_osrm": 7
+  },
+  {
+   "id": "bv-hoan-my",
+   "ten": "Bệnh viện Hoàn Mỹ Thủ Đức",
+   "nhom": "benh-vien",
+   "lon": 106.7736156,
+   "lat": 10.887522,
+   "thang_km": 4.92,
+   "km": 7.0,
+   "phut": 14,
+   "cdt_phut": 13,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "bv-hoan-my",
+   "phut_osrm": 8
+  },
+  {
+   "id": "bv-dong-sai-gon",
+   "ten": "Bệnh viện Đông Sài Gòn",
+   "nhom": "benh-vien",
+   "cdt_phut": 1,
+   "tim": [
+    "Bệnh viện Đông Sài Gòn",
+    "Bệnh viện Đa khoa Đông Sài Gòn"
+   ]
+  },
+  {
+   "id": "bv-da-khoa-thu-duc",
+   "ten": "Bệnh viện Đa khoa Thủ Đức",
+   "nhom": "benh-vien",
+   "cdt_phut": 3,
+   "tim": [
+    "Bệnh viện Đa khoa khu vực Thủ Đức"
+   ]
+  },
+  {
+   "id": "vincom-thu-duc",
+   "ten": "Vincom Plaza Thủ Đức",
+   "nhom": "tttm",
+   "lon": 106.7651765,
+   "lat": 10.8498657,
+   "thang_km": 2.91,
+   "km": 3.8,
+   "phut": 8,
+   "cdt_phut": null,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "vincom-thu-duc",
+   "phut_osrm": 5
+  },
+  {
+   "id": "gigamall",
+   "ten": "GIGAMALL",
+   "nhom": "tttm",
+   "lon": 106.7219346,
+   "lat": 10.8279455,
+   "thang_km": 3.89,
+   "km": 4.9,
+   "phut": 10,
+   "cdt_phut": 10,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "gigamall",
+   "phut_osrm": 6
+  },
+  {
+   "id": "van-phuc",
+   "ten": "Diamond Square, Vạn Phúc Water Show",
+   "nhom": "cong-vien",
+   "cdt_phut": 10,
+   "tim": [
+    "Vạn Phúc City",
+    "Khu đô thị Vạn Phúc"
+   ]
+  },
+  {
+   "id": "cho-dau-moi",
+   "ten": "Chợ đầu mối nông sản Thủ Đức",
+   "nhom": "cho",
+   "lon": 106.7280556,
+   "lat": 10.8697132,
+   "thang_km": 1.82,
+   "km": 3.5,
+   "phut": 7,
+   "cdt_phut": 3,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "cho-dau-moi",
+   "phut_osrm": 5
+  },
+  {
+   "id": "cho-thu-duc",
+   "ten": "Chợ Thủ Đức",
+   "nhom": "cho",
+   "lon": 106.7541974,
+   "lat": 10.8502385,
+   "thang_km": 1.8,
+   "km": 2.8,
+   "phut": 6,
+   "cdt_phut": 8,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "cho-thu-duc",
+   "phut_osrm": 3
+  },
+  {
+   "id": "coopmart-tam-binh",
+   "ten": "Co.opmart Tam Bình",
+   "nhom": "cho",
+   "cdt_phut": 5,
+   "tim": [
+    "Co.opmart Tam Bình"
+   ]
+  },
+  {
+   "id": "cho-tam-binh",
+   "ten": "Chợ Tam Bình",
+   "nhom": "cho",
+   "cdt_phut": 5,
+   "tim": [
+    "Chợ Tam Bình, Thủ Đức"
+   ]
+  },
+  {
+   "id": "cho-tam-ha",
+   "ten": "Chợ Tam Hà",
+   "nhom": "cho",
+   "cdt_phut": 3,
+   "tim": [
+    "Chợ Tam Hà, Thủ Đức"
+   ]
+  },
+  {
+   "id": "ubnd-tam-binh",
+   "ten": "UBND phường Tam Bình",
+   "nhom": "hanh-chinh",
+   "lon": 106.7347353,
+   "lat": 10.8681251,
+   "thang_km": 1.24,
+   "km": 1.9,
+   "phut": 4,
+   "cdt_phut": 5,
+   "nguon_toa_do": "Nominatim / OpenStreetMap (nominatim.openstreetmap.org)",
+   "nguon_duong": "OSRM máy chủ công khai, ô tô, chưa tính kẹt xe",
+   "kn": "ubnd-tam-binh",
+   "phut_osrm": 2
+  }
+ ],
+ "gia_dinh_phut": "Số phút = quãng đường ô tô (OSRM) chia tốc độ trung bình 30 km/giờ cho 20 km đầu, 50 km/giờ cho phần còn lại, làm tròn lên. Chưa tính kẹt xe."
+}

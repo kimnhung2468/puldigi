@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy One Elite - bản đồ 3D</title>
+<meta name="description" content="Bản demo bản đồ 3D dự án căn hộ Happy One Elite, 218 Tam Bình, TP.HCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230f2a52%27/%3E%3Cpath d=%27M9 24V8h4v6h6V8h4v16h-4v-6h-6v6z%27 fill=%27%23c9a227%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="map" aria-label="Bản đồ 3D dự án"></div>
+
+<div id="hero" class="hero">
+  <img class="hero-img" src="img/phoi-canh.webp" alt="" onerror="this.remove()">
+  <div class="hero-text">
+    <h1>Happy One Elite</h1>
+    <p>218 Tam Bình, TP.HCM</p>
+    <span class="hero-load">Đang tải bản đồ 3D</span>
+  </div>
+</div>
+
+<header class="brand">
+  <h1>Happy One Elite</h1>
+  <p>218 Tam Bình, TP.HCM</p>
+  <span class="chip">Bản demo - Puldigi</span>
+</header>
+<a class="cta" href="https://puldigi.com/#s-footer" target="_blank" rel="noopener">Liên hệ Puldigi</a>
+
+<nav id="ruler" class="ruler" aria-label="Thước tầng">
+  <button id="btn-all" class="ruler-all" type="button">Cả tháp</button>
+  <div id="ruler-rows" class="ruler-rows"></div>
+</nav>
+
+<div id="hover-tip" class="tip" hidden></div>
+<div id="note" class="note" hidden></div>
+
+<nav id="crumb" class="crumb" aria-label="Đường dẫn"></nav>
+
+<div id="xc-labels" class="xc-labels" aria-hidden="true"></div>
+<svg id="xc-svg" class="xc-svg" aria-hidden="true"><polyline points=""/></svg>
+<div id="xc-dot" class="xc-dot" hidden></div>
+
+<aside id="ds" class="ds" hidden aria-live="polite"></aside>
+
+<aside id="card" class="card" aria-live="polite">
+  <button id="card-close" class="card-close" type="button" aria-label="Đóng thẻ căn">×</button>
+  <p class="card-sub" id="card-sub"></p>
+  <h2 id="card-ma"></h2>
+  <dl id="card-dl">
+    <div><dt>Loại căn</dt><dd id="card-loai"></dd></div>
+    <div><dt>Diện tích</dt><dd id="card-dt"></dd></div>
+    <div id="card-huong-row"><dt>Hướng ban công</dt><dd id="card-huong"></dd></div>
+    <div id="card-nang-row"><dt>Nắng ban công hôm nay</dt><dd id="card-nang"></dd></div>
+  </dl>
+  <p class="card-note">Nắng tính theo vị trí mặt trời và khối hai tháp, chưa tính nhà xung quanh và mây.</p>
+  <button type="button" id="card-thumb" class="card-thumb" aria-label="Phóng to mặt bằng tầng"><span class="mb-wrap"><img id="card-img" alt=""><svg id="card-svg" class="mb-svg" preserveAspectRatio="none" aria-hidden="true"></svg></span><span class="card-thumb-cap">Mặt bằng tầng điển hình</span></button>
+  <div id="card-nt" class="card-nt" hidden>
+    <p class="card-nt-h">Nội thất <span id="card-nt-nguon"></span></p>
+    <div id="card-nt-list" class="card-nt-list"></div>
+  </div>
+  <div class="card-btns">
+    <button type="button" id="card-layout" class="btn pri">Xem layout</button>
+    <button type="button" id="card-fly" class="btn">Bay tới</button>
+  </div>
+  <div class="card-btns two">
+    <button type="button" id="card-cmp" class="btn">So sánh</button>
+    <button type="button" id="card-link" class="btn">Sao chép link</button>
+  </div>
+  <button type="button" id="card-list" class="btn-link">‹ Danh sách căn</button>
+  <p class="card-foot" id="card-foot">Diện tích theo mặt bằng chủ đầu tư (mặt bằng không ghi tính tim tường hay thông thuỷ). Mã căn ghép từ tháp, tầng và số căn trên mặt bằng CĐT. Thông tin mang tính tham khảo.</p>
+</aside>
+
+<aside id="steps" class="steps" hidden>
+  <button id="steps-x" class="steps-x" type="button" aria-label="Đóng hướng dẫn">×</button>
+  <h3>3 bước xem căn</h3>
+  <ol>
+    <li data-s="1"><b>1</b><span>Chọn toà<small>Bấm vào một tháp trên bản đồ</small></span></li>
+    <li data-s="2"><b>2</b><span>Chọn tầng<small>Bấm một tầng ở thước bên phải</small></span></li>
+    <li data-s="3"><b>3</b><span>Chọn căn<small>Bấm căn trên mặt cắt hoặc trong danh sách</small></span></li>
+  </ol>
+  <button id="steps-never" class="btn-link" type="button">Không hiện lại</button>
+</aside>
+
+<nav class="tabs" id="tabs" aria-label="Chọn nội dung">
+  <button type="button" class="on" data-tab="toa-nha">Toà nhà</button>
+  <button type="button" data-tab="tien-ich">Tiện ích</button>
+  <button type="button" data-tab="ket-noi">Kết nối</button>
+  <button type="button" data-tab="chi-duong">Chỉ đường</button>
+  <button type="button" data-tab="ha-tang">Hạ tầng</button>
+  <button type="button" data-tab="nang">Nắng</button>
+  <button type="button" data-tab="thong-tin">Thông tin</button>
+  <button type="button" data-tab="bang-can">Bảng căn</button>
+  <button type="button" data-tab="mat-bang">Mặt bằng</button>
+</nav>
+<section id="panel" class="panel" hidden aria-live="polite">
+  <button id="panel-x" class="panel-x" type="button" aria-label="Đóng">×</button>
+  <div id="panel-body"></div>
+</section>
+<div id="lightbox" class="lightbox" hidden><span class="mb-wrap"><img id="lb-img" alt=""><svg id="lb-svg" class="mb-svg" preserveAspectRatio="none" aria-hidden="true"></svg></span><p id="lb-cap"></p></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "ghi_chu": "ghim = vi tri du an CDT cung cap (04/12/2026). xoay_bac_deg = goc la ban tren mat bang tang dien hinh CDT. lech_*_m dich ca cum thap so voi ghim. Dat lai 04/12/2026 (cong-cu/dat-lai-vi-tri.py): cong vao anh tang 1 trung ghim, thap A trung khoi thap A tren anh tang 1; kich thuoc theo mat bang dien hinh.",
+ "ghim": [
+  10.858274582755953,
+  106.73996577608058
+ ],
+ "xoay_bac_deg": 29.2,
+ "lech_bac_m": -30.223,
+ "lech_dong_m": 82.861,
+ "mb_tien_ich": {
+  "tam_thap_px": [
+   780,
+   1130
+  ],
+  "m_moi_px": 0.128,
+  "xoay_bac_deg": 38.25,
+  "ghi_chu": "tam_thap_px = tam cum thap tren anh mat bang tang 1; m_moi_px do tu chieu dai thap A"
+ }
+}

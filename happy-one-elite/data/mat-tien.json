@@ -1,0 +1,93 @@
+{
+ "ghi_chu": "Thong so mat tien, lay mau va nhip theo anh phoi canh CDT (phoi-canh-ngay, phoi-canh-dem). Cac con so do (m) la UOC TINH, khong phai so cua CDT. Mau la hex sRGB.",
+ "mau": {
+  "kem": "#e6d3b0",
+  "kem_toi": "#c9b08a",
+  "nau": "#5b4f47",
+  "nau_toi": "#453b36",
+  "kinh": "#586f82",
+  "kinh_sang": "#8197aa",
+  "lan_can_kinh": "#9fbccd",
+  "cay": "#4f7a3a",
+  "cay_toi": "#37592a",
+  "den_cua_so": "#ffcf7a",
+  "vien_khung_dem": "#ffc65c",
+  "sanh": "#ffd98a",
+  "mai": "#b9ab94",
+  "nuoc": "#22c6ea",
+  "nuoc_sang": "#8df0ff"
+ },
+ "nhip": {
+  "buoc_cua_m": 3.6,
+  "khung_rong_buoc": 2,
+  "khung_cao_tang": 3,
+  "ban_kinh_bo_goc_m": 1.3,
+  "ty_le_khung_kem": 0.72,
+  "ty_le_cua_ngang": 0.56,
+  "ty_le_cua_doc": 0.42,
+  "ty_le_ban_cong_kinh": 0.5,
+  "ty_le_cay_bac": 0.1,
+  "so_tang_de": 4,
+  "so_tang_sanh": 2,
+  "chieu_cao_ria_mai_m": 3.2,
+  "xac_suat_den_dem": 0.36
+ },
+ "ho_boi": {
+  "uoc_tinh": true,
+  "dai_m": 20,
+  "rong_m": 7.5,
+  "cao_thanh_m": 2.6,
+  "ghi": "Kich thuoc va vi tri uoc tinh: bac ngang khe giua hai thap (dai noi hai thap tren mat bang dien hinh), dat tren mai. Chua co so do cua CDT."
+ },
+ "anh_sang": {
+  "bau_troi_ngay": "#9cc4ef",
+  "bau_troi_dem": "#0b1a3a",
+  "xam_nhat_toi_thieu": 0.18
+ },
+ "khoi_toa": {
+  "ghi_chu": "Mau do truc tiep tu nguon/phoi-canh-ngay.webp (k-means tren vung thap trai, khoi giua, thap phai, de, o dien 1600x1600): be sang #ddccbe/#eed9c1, be trung #c8af95/#c3ae9a, nau xam #6a5f58/#635646, nau dam #41362f, kinh #97a1a7/#78828a, khoi giua xam #989998/#717a81/#5f5d5c, de nau-be #c5ae93. Tong be xam am, khong ngả vàng.",
+  "mau": {
+   "kem_sang": "#e8ddcc",
+   "kem": "#d6c6ae",
+   "be": "#c9ab88",
+   "be_toi": "#a98d6c",
+   "nau_xam": "#6b605a",
+   "nau_dam": "#453b35",
+   "tuong_giua": "#665e58",
+   "tuong_giua_toi": "#544c47",
+   "kinh": "#8a8d8e",
+   "kinh_toi": "#5b6874",
+   "lan_can_kinh": "#a9bec9",
+   "de": "#a58e70",
+   "de_dai": "#e8ddcc",
+   "sanh": "#d9a850",
+   "cay": "#5b6a2c",
+   "cay_toi": "#43562a",
+   "san_mai": "#cbc3b6",
+   "nuoc": "#10b6cf",
+   "nuoc_sang": "#7cecef",
+   "den": "#ff9a2e",
+   "vien_dem": "#fff1d6",
+   "thap_tuong": "#c2a888",
+   "thap_toi": "#8e7358",
+   "de_kinh": "#4d433d",
+   "khung_trang": "#f2efe8",
+   "kinh_giua": "#585e63",
+   "lan_can_12a": "#bd8d79",
+   "de_band": "#b9a589",
+   "kinh_thap": "#808486",
+   "kinh_tret": "#8a8580",
+   "vuon": "#6f8a45"
+  },
+  "nhip": {
+   "buoc_cua_m": 3.6,
+   "xac_suat_den_dem": 0.38
+  },
+  "uoc_tinh": [
+   "nhom tang de = tang 1-5 (theo anh: de ket thuc o khoang 20 m)",
+   "chieu cao khung mai (A 3.7/2.6 m, B 8/5.6 m tren tang 25) do tu ti le anh",
+   "ho boi 30 x 11.5 m dat bac ngang khe, kich thuoc lay tu mat bang tang 26 (khoang 36 x 14 m) thu nho cho vua mai"
+  ],
+  "ghi_chu_v2": "Mau vong 2 do lai tu phoi-canh-ngay-2000: thap be nau #caab87/#d0b290, khoi giua xam nau, de nau co dai kem, sanh vang #d5aa3f."
+ }
+}

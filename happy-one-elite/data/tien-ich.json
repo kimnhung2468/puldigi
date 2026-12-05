@@ -1,0 +1,628 @@
+{
+ "nguon": "Số và tên theo e-leaflet chủ đầu tư \"HPO ELITE_E-LEAFLET_FINAL\" (trang mặt bằng tiện ích tầng 1, 12A, 26).",
+ "ghi_chu": "x, y là mét về phía đông và phía bắc tính từ tâm hai tháp. Vị trí đọc từ ảnh mặt bằng tiện ích rồi khớp vào mặt bằng điển hình, sai số vài mét. px là toạ độ số trên ảnh anh (dùng để cắt khung xem). Ảnh tầng 1 và 12A, 26 lấy từ trang đại lý, trước khi đăng phải thay bằng ảnh cắt từ e-leaflet CĐT.",
+ "nhom_mau": {
+  "don": [
+   "Đón tiếp và vận hành",
+   "#6b7a93"
+  ],
+  "xanh": [
+   "Cảnh quan và thư giãn",
+   "#4f9a5d"
+  ],
+  "tre": [
+   "Trẻ em",
+   "#d4763c"
+  ],
+  "the": [
+   "Thể thao và hồ bơi",
+   "#3f7fc8"
+  ],
+  "cd": [
+   "Sinh hoạt cộng đồng",
+   "#a0569a"
+  ]
+ },
+ "huong": [
+  {
+   "ten": "Hướng trung tâm Bình Dương",
+   "az": -38.1
+  },
+  {
+   "ten": "Hướng Landmark 81",
+   "az": 171.1
+  }
+ ],
+ "nhom": [
+  {
+   "id": "tang-1",
+   "tang": "1",
+   "ten": "Tầng 1",
+   "mo_ta": "Cổng chào, công viên ánh sáng, mầm non, sân thể thao",
+   "cao_ghim": 1.6,
+   "anh": "img/tien-ich/tang-1.webp",
+   "anh_wh": [
+    1353,
+    1008
+   ],
+   "muc": [
+    {
+     "so": "01",
+     "ten": "Cổng chào",
+     "nhom": "don",
+     "x": -58.999,
+     "y": 18.694,
+     "px": [
+      270,
+      195
+     ],
+     "vi_tri": "Phía tây khu đất"
+    },
+    {
+     "so": "02",
+     "ten": "Vườn nhiệt đới",
+     "nhom": "xanh",
+     "x": -46.982,
+     "y": 35.494,
+     "px": [
+      425,
+      150
+     ],
+     "vi_tri": "Phía tây bắc khu đất"
+    },
+    {
+     "so": "03",
+     "ten": "Sảnh đón âm thanh",
+     "nhom": "don",
+     "x": -1.262,
+     "y": 13.684,
+     "px": [
+      600,
+      505
+     ],
+     "vi_tri": "Giữa hai tháp, khu sảnh và trục cảnh quan trung tâm"
+    },
+    {
+     "so": "04",
+     "ten": "Khu giao hàng",
+     "nhom": "don",
+     "x": -17.346,
+     "y": 0.996,
+     "px": [
+      440,
+      505
+     ],
+     "vi_tri": "Phía tây khu đất"
+    },
+    {
+     "so": "05",
+     "ten": "Nghiêm linh đài",
+     "nhom": "xanh",
+     "vi_tri": "Có trong danh sách e-leaflet, mặt bằng không ghi số vị trí."
+    },
+    {
+     "so": "06",
+     "ten": "Hộp giao hàng thông minh",
+     "nhom": "don",
+     "x": -11.051,
+     "y": 0.257,
+     "px": [
+      475,
+      540
+     ],
+     "vi_tri": "Phía tây nam khu đất"
+    },
+    {
+     "so": "07",
+     "ten": "Quảng trường ánh sáng",
+     "nhom": "xanh",
+     "x": 9.941,
+     "y": 0.502,
+     "px": [
+      605,
+      640
+     ],
+     "vi_tri": "Phía nam khu đất"
+    },
+    {
+     "so": "08",
+     "ten": "Công viên ánh sáng",
+     "nhom": "xanh",
+     "x": 24.476,
+     "y": -7.593,
+     "px": [
+      655,
+      760
+     ],
+     "vi_tri": "Phía đông nam khu đất"
+    },
+    {
+     "so": "8a",
+     "ten": "Hồ nước nắng mai",
+     "nhom": "xanh",
+     "cha": "08",
+     "x": 15.083,
+     "y": -6.031,
+     "px": [
+      605,
+      705
+     ],
+     "vi_tri": "Phía nam khu đất"
+    },
+    {
+     "so": "8b",
+     "ten": "Tường ánh nắng",
+     "nhom": "xanh",
+     "cha": "08",
+     "x": 14.071,
+     "y": -22.312,
+     "px": [
+      520,
+      800
+     ],
+     "vi_tri": "Phía nam khu đất"
+    },
+    {
+     "so": "8c",
+     "ten": "Vườn xanh công việc",
+     "nhom": "cd",
+     "cha": "08",
+     "x": 5.858,
+     "y": -10.862,
+     "px": [
+      525,
+      690
+     ],
+     "vi_tri": "Phía nam khu đất"
+    },
+    {
+     "so": "8d",
+     "ten": "Vườn trẻ thơ",
+     "nhom": "tre",
+     "cha": "08",
+     "x": 29.986,
+     "y": 8.16,
+     "px": [
+      765,
+      690
+     ],
+     "vi_tri": "Phía đông khu đất"
+    },
+    {
+     "so": "8e",
+     "ten": "Đường chạy bộ Elite",
+     "nhom": "the",
+     "cha": "08",
+     "x": 7.457,
+     "y": -24.267,
+     "px": [
+      470,
+      780
+     ],
+     "vi_tri": "Phía nam khu đất"
+    },
+    {
+     "so": "8f",
+     "ten": "Vườn ký ức",
+     "nhom": "xanh",
+     "cha": "08",
+     "x": -4.914,
+     "y": -20.982,
+     "px": [
+      410,
+      700
+     ],
+     "vi_tri": "Phía tây nam khu đất"
+    },
+    {
+     "so": "8g",
+     "ten": "Vườn thư giãn",
+     "nhom": "xanh",
+     "cha": "08",
+     "x": 32.163,
+     "y": -8.049,
+     "px": [
+      700,
+      800
+     ],
+     "vi_tri": "Phía đông nam khu đất"
+    },
+    {
+     "so": "9",
+     "ten": "Trường mầm non Elite",
+     "nhom": "tre",
+     "x": 58.57,
+     "y": 22.545,
+     "px": [
+      1010,
+      740
+     ],
+     "vi_tri": "Khối đế tháp B (Lumic), theo mặt bằng tầng 1",
+     "them": "Theo mặt bằng tầng 1 và tầng 2 trong e-leaflet: khối mầm non rộng 366,1 m² ở tầng 1 và 269,6 m² ở tầng 2."
+    },
+    {
+     "so": "10",
+     "ten": "Khu vui chơi trẻ em",
+     "nhom": "tre",
+     "x": 49.256,
+     "y": 5.427,
+     "px": [
+      870,
+      800
+     ],
+     "vi_tri": "Phía đông khu đất"
+    },
+    {
+     "so": "11",
+     "ten": "Vườn BBQ",
+     "nhom": "cd",
+     "x": 44.616,
+     "y": 70.224,
+     "px": [
+      1155,
+      380
+     ],
+     "vi_tri": "Phía đông bắc khu đất"
+    },
+    {
+     "so": "12",
+     "ten": "Khu thể thao đa năng ngoài trời",
+     "nhom": "the",
+     "x": 74.2,
+     "y": 52.963,
+     "px": [
+      1253,
+      629
+     ],
+     "vi_tri": "Phía đông khu đất"
+    },
+    {
+     "so": "13",
+     "ten": "Sân cầu lông và pickleball",
+     "nhom": "the",
+     "x": 59.371,
+     "y": 63.926,
+     "px": [
+      1215,
+      490
+     ],
+     "vi_tri": "Phía đông bắc khu đất"
+    },
+    {
+     "so": "14",
+     "ten": "Bãi đậu xe (3 khu A, B và C)",
+     "nhom": "don",
+     "vi_tri": "Có trong danh sách e-leaflet, mặt bằng không ghi số vị trí."
+    },
+    {
+     "so": "14a",
+     "ten": "Khu A: khu đậu xe cổng vào",
+     "nhom": "don",
+     "cha": "14",
+     "x": -73.892,
+     "y": 4.505,
+     "px": [
+      110,
+      210
+     ],
+     "vi_tri": "Phía tây khu đất"
+    },
+    {
+     "so": "14b",
+     "ten": "Khu B: khu đậu xe trước trường mầm non",
+     "nhom": "don",
+     "cha": "14",
+     "x": 79.991,
+     "y": 26.393,
+     "px": [
+      1160,
+      820
+     ],
+     "vi_tri": "Phía đông khu đất"
+    },
+    {
+     "so": "14c",
+     "ten": "Khu C: khu đậu xe gần sân thể thao",
+     "nhom": "don",
+     "cha": "14",
+     "x": 61.547,
+     "y": 47.717,
+     "px": [
+      1150,
+      600
+     ],
+     "vi_tri": "Phía đông bắc khu đất"
+    }
+   ]
+  },
+  {
+   "id": "tang-12a",
+   "tang": "12A",
+   "ten": "Tầng 12A",
+   "mo_ta": "Hai công viên trên cao ở cầu nối",
+   "cao_ghim": 1.6,
+   "anh": "img/tien-ich/tang-12a.webp",
+   "anh_wh": [
+    1483,
+    1536
+   ],
+   "muc": [
+    {
+     "so": "21",
+     "ten": "Công viên âm thanh trên cao",
+     "nhom": "xanh",
+     "x": -0.87,
+     "y": 4.96,
+     "px": [
+      722,
+      988
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp"
+    },
+    {
+     "so": "21a",
+     "ten": "Vườn chuông gió",
+     "nhom": "xanh",
+     "cha": "21",
+     "vi_tri": "Thuộc khu 21. Mặt bằng không ghi vị trí riêng."
+    },
+    {
+     "so": "21b",
+     "ten": "Vườn nước và thiên nhiên",
+     "nhom": "xanh",
+     "cha": "21",
+     "vi_tri": "Thuộc khu 21. Mặt bằng không ghi vị trí riêng."
+    },
+    {
+     "so": "21c",
+     "ten": "Vườn tiếng sỏi",
+     "nhom": "xanh",
+     "cha": "21",
+     "vi_tri": "Thuộc khu 21. Mặt bằng không ghi vị trí riêng."
+    },
+    {
+     "so": "22",
+     "ten": "Công viên ánh sáng trên cao",
+     "nhom": "xanh",
+     "x": 3.1,
+     "y": -1.17,
+     "px": [
+      714,
+      1076
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp"
+    },
+    {
+     "so": "22a",
+     "ten": "Vườn bình minh",
+     "nhom": "xanh",
+     "cha": "22",
+     "vi_tri": "Thuộc khu 22. Mặt bằng không ghi vị trí riêng."
+    },
+    {
+     "so": "22b",
+     "ten": "Vườn yoga hoàng hôn",
+     "nhom": "the",
+     "cha": "22",
+     "vi_tri": "Thuộc khu 22. Mặt bằng không ghi vị trí riêng."
+    },
+    {
+     "so": "22c",
+     "ten": "Vườn mai và ánh sáng",
+     "nhom": "xanh",
+     "cha": "22",
+     "vi_tri": "Thuộc khu 22. Mặt bằng không ghi vị trí riêng."
+    }
+   ]
+  },
+  {
+   "id": "tang-26",
+   "tang": "26",
+   "ten": "Tầng 26",
+   "mo_ta": "Hồ bơi đáy kính, sauna, vườn trên mái",
+   "cao_ghim": 1.6,
+   "anh": "img/tien-ich/tang-26.webp",
+   "anh_wh": [
+    1483,
+    1536
+   ],
+   "muc": [
+    {
+     "so": "24",
+     "ten": "Sân thể thao trên cao ngoài trời",
+     "nhom": "the",
+     "x": -47.2,
+     "y": -9.78,
+     "px": [
+      122,
+      778
+     ],
+     "vi_tri": "Trên tháp A (Sonic)"
+    },
+    {
+     "so": "25",
+     "ten": "Vườn xích đu",
+     "nhom": "xanh",
+     "x": -32.42,
+     "y": -25.28,
+     "px": [
+      144,
+      1036
+     ],
+     "vi_tri": "Trên tháp A (Sonic)"
+    },
+    {
+     "so": "26",
+     "ten": "Vườn thảo mộc",
+     "nhom": "xanh",
+     "x": -27.46,
+     "y": -33.71,
+     "px": [
+      127,
+      1153
+     ],
+     "vi_tri": "Trên tháp A (Sonic)"
+    },
+    {
+     "so": "27",
+     "ten": "Vườn đón nắng",
+     "nhom": "xanh",
+     "x": -16.15,
+     "y": -26.12,
+     "px": [
+      291,
+      1167
+     ],
+     "vi_tri": "Trên tháp A (Sonic), góc phía nam"
+    },
+    {
+     "so": "28",
+     "ten": "Hồ bơi đáy kính pha lê trên cao",
+     "nhom": "the",
+     "x": -0.98,
+     "y": -1.54,
+     "px": [
+      620,
+      1050
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp",
+     "them": "E-leaflet nêu đây là hồ bơi đáy kính trên cao lần đầu xuất hiện trong khu vực (lý do số 2 trong 8 lý do chọn dự án). Trên ảnh mặt bằng tầng 26, ô số đặt ở hồ bơi ghi \"22\" (in nhầm từ tầng 12A), trang này ghi đúng số 28 theo chú thích."
+    },
+    {
+     "so": "29",
+     "ten": "Sân tắm nắng trên cao",
+     "nhom": "xanh",
+     "x": -6.13,
+     "y": 0.91,
+     "px": [
+      590,
+      988
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp",
+     "them": "Vị trí suy từ hình vẽ hàng ghế tắm nắng dọc mép hồ. Ô số ở đây trên ảnh CĐT ghi \"21\" (in nhầm từ tầng 12A)."
+    },
+    {
+     "so": "30",
+     "ten": "Tiểu đình giọt nước",
+     "nhom": "xanh",
+     "x": 15.17,
+     "y": 8.46,
+     "px": [
+      848,
+      1078
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp",
+     "them": "Vị trí suy từ hình vẽ đình tròn nhỏ ở góc hồ. Ảnh CĐT không ghi số cho mục này."
+    },
+    {
+     "so": "31",
+     "ten": "Hồ thủy lực",
+     "nhom": "the",
+     "x": 21.01,
+     "y": 15.58,
+     "px": [
+      957,
+      1055
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "32",
+     "ten": "Hồ bơi trẻ em trên cao và sân chơi nước",
+     "nhom": "tre",
+     "x": 14.36,
+     "y": 18.73,
+     "px": [
+      918,
+      975
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "33",
+     "ten": "Khu sauna thượng tầng",
+     "nhom": "the",
+     "x": -1.65,
+     "y": 8.0,
+     "px": [
+      686,
+      910
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp"
+    },
+    {
+     "so": "34",
+     "ten": "Phòng thư giãn thượng tầng",
+     "nhom": "xanh",
+     "x": -11.97,
+     "y": -0.28,
+     "px": [
+      526,
+      912
+     ],
+     "vi_tri": "Khu cầu nối giữa hai tháp"
+    },
+    {
+     "so": "35",
+     "ten": "Vườn bậc thang hoàng hôn",
+     "nhom": "xanh",
+     "x": 31.07,
+     "y": 10.43,
+     "px": [
+      1166,
+      1080
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "36",
+     "ten": "Sân đón nắng trên cao",
+     "nhom": "xanh",
+     "x": 39.52,
+     "y": 6.08,
+     "px": [
+      1199,
+      1190
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "37",
+     "ten": "Võng lưới trên không",
+     "nhom": "xanh",
+     "x": 49.78,
+     "y": -4.38,
+     "px": [
+      1194,
+      1367
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "38",
+     "ten": "Vườn trà trên không",
+     "nhom": "cd",
+     "x": 52.35,
+     "y": 11.29,
+     "px": [
+      1352,
+      1258
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    },
+    {
+     "so": "39",
+     "ten": "Vườn BBQ trên cao",
+     "nhom": "cd",
+     "x": 37.95,
+     "y": 18.4,
+     "px": [
+      1293,
+      1073
+     ],
+     "vi_tri": "Trên tháp B (Lumic)"
+    }
+   ]
+  }
+ ]
+}

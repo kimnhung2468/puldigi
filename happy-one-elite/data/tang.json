@@ -1,0 +1,162 @@
+{
+ "ghi_chu": "SO UOC TINH. Chua co chieu cao tung tang thuc te cua CDT. Sua file nay khi co mat cat. Don vi: met. Tong den mai khoang 100 m. | 04/12: tang 22-25 sua tu space-villa sang can-ho theo mat bang that, chi vai can la SV (xem san-vuon.json)",
+ "tang": [
+  {
+   "ten": "1",
+   "cao": 5.4,
+   "nhom": "thuong-mai"
+  },
+  {
+   "ten": "2",
+   "cao": 4.2,
+   "nhom": "thuong-mai"
+  },
+  {
+   "ten": "3",
+   "cao": 4.2,
+   "nhom": "thuong-mai-officetel"
+  },
+  {
+   "ten": "4",
+   "cao": 3.3,
+   "nhom": "officetel"
+  },
+  {
+   "ten": "5",
+   "cao": 3.3,
+   "nhom": "officetel"
+  },
+  {
+   "ten": "6",
+   "cao": 3.3,
+   "nhom": "officetel"
+  },
+  {
+   "ten": "7",
+   "cao": 3.3,
+   "nhom": "can-ho"
+  },
+  {
+   "ten": "8",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "9",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "10",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "11",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "12",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "12A",
+   "cao": 4.2,
+   "nhom": "vuon",
+   "ghi": "Vuon treo, tang lanh nan"
+  },
+  {
+   "ten": "14",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "15",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "16",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "17",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "18",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "19",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "20",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "21",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true
+  },
+  {
+   "ten": "22",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "ghi": "Tang can ho dien hinh (mat bang 12A-22)"
+  },
+  {
+   "ten": "23",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true,
+   "ghi": "Mat bang that (nguon/mat-bang-tang-23-24.webp): 3 can 2BR+SV1 o dau Nam (A01, A02 thap A, B07 thap B); B08 la 2BR+ 104,67 m2"
+  },
+  {
+   "ten": "24",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true,
+   "ghi": "Mat bang that: A06 la 2BR+SV2 (dau Bac thap A), B08 la 2BR+SV1 (dau Nam thap B)"
+  },
+  {
+   "ten": "25",
+   "cao": 3.3,
+   "nhom": "can-ho",
+   "mat_bang": true,
+   "ghi": "Mat bang that (nguon/mat-bang-tang-25.jpg): B06 la 2BR+SV3 (dau Nam thap B); dau Bac thap A la san vuon mai"
+  },
+  {
+   "ten": "26",
+   "cao": 4.5,
+   "nhom": "tien-ich",
+   "ghi": "Tien ich mai, ho boi day kinh"
+  }
+ ],
+ "mai": 8.2,
+ "ham": [
+  "B2",
+  "B1"
+ ]
+}

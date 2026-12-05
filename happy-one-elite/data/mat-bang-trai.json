@@ -1,0 +1,23 @@
+{
+ "ghi_chu": "Anh trai mat dat. 4 goc [kinh do, vi do] theo thu tu tren-trai, tren-phai, duoi-phai, duoi-trai cua anh. Dat lai 04/12/2026 bang cong-cu/dat-lai-vi-tri.py: cong vao trung ghim CDT, xoay 38.25 do, 0.128 m/px.",
+ "anh": "img/mat-bang-tang-1-trai.png",
+ "goc": [
+  [
+   106.739796651,
+   10.858150963
+  ],
+  [
+   106.741040664,
+   10.859114107
+  ],
+  [
+   106.741771297,
+   10.858203896
+  ],
+  [
+   106.740527284,
+   10.857240752
+  ]
+ ],
+ "zoom_tu": 15
+}

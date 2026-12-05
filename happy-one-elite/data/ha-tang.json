@@ -1,0 +1,380 @@
+{
+ "ghi_chu": "Hiện trạng và quy hoạch hạ tầng quanh Happy One Elite. Mỗi mục có nguồn báo chí hoặc văn bản chính thống, ghi ngày khi biết. Số liệu đúng tại thời điểm bài báo, có thể thay đổi. Cập nhật 03/12/2026.",
+ "trang_thai": {
+  "khai-thac": [
+   "Đang khai thác",
+   "#3c9a5f"
+  ],
+  "thi-cong": [
+   "Đang thi công",
+   "#e0902a"
+  ],
+  "chuan-bi": [
+   "Chuẩn bị khởi công",
+   "#5b7fc4"
+  ],
+  "cho": [
+   "Chờ tái khởi động",
+   "#c0485a"
+  ],
+  "sap": [
+   "Sắp đưa vào khai thác",
+   "#7a5cc0"
+  ]
+ },
+ "muc": [
+  {
+   "id": "vd2-doan-3",
+   "ten": "Vành đai 2, đoạn Phạm Văn Đồng đến nút giao Gò Dưa (đoạn 3)",
+   "loai": "duong",
+   "tt": "cho",
+   "gan": true,
+   "quy_mo": "Dài khoảng 2,7 km, hợp đồng BT, tổng vốn hơn 2.700 tỉ đồng (trong đó giải phóng mặt bằng hơn 1.800 tỉ). Toàn tuyến Vành đai 2 quy mô 6 đến 10 làn xe.",
+   "tien_do": "Khởi công cuối năm 2017, dừng thi công từ tháng 3/2020. Chính phủ đã ban hành nghị quyết tháo gỡ. Giữa năm 2026 báo chí ghi nhận công trường vẫn chưa thi công lại. TP.HCM đặt mục tiêu khép kín Vành đai 2 qua khu Thủ Đức cũ vào cuối năm 2027.",
+   "y_nghia": "Đoạn tuyến đi ngang phía tây dự án. Điểm gần nhất trên hướng tuyến trong OpenStreetMap cách ghim dự án khoảng 315 m (đường chim bay).",
+   "diem": [
+    106.7371382,
+    10.8572375
+   ],
+   "diem_nhan": "Hướng tuyến Vành đai 2",
+   "nguon_diem": "OpenStreetMap, way 1220416550 (Dự án đường Vành đai 2)",
+   "nen_ten": [
+    "Vành đai 2",
+    "Dự án đường Vành đai 2"
+   ],
+   "nguon": [
+    {
+     "ten": "KTSG Online: Tuyến Phạm Văn Đồng, nút giao Gò Dưa trên vành đai 2 sắp thoát kẹt?",
+     "url": "https://thesaigontimes.vn/saigontimes/tuyen-pham-van-dong-nut-giao-go-dua-tren-vanh-dai-2-sap-thoat-ket/",
+     "ngay": "2026"
+    },
+    {
+     "ten": "KTSG Online: Dự án Vành đai 2 đoạn 3 tiếp tục im ắng sau kế hoạch thi công trở lại",
+     "url": "https://thesaigontimes.vn/saigontimes/du-an-vanh-dai-2-doan-3-tiep-tuc-im-ang-sau-ke-hoach-thi-cong-tro-lai/",
+     "ngay": "2026"
+    },
+    {
+     "ten": "CafeLand: Đoạn 3 do Công ty CP đầu tư Văn Phú Bác Ái làm chủ đầu tư, khởi công cuối 2017",
+     "url": "https://cafeland.vn/tin-tuc/sau-nhieu-nam-do-dang-doan-vanh-dai-nghin-ti-o-tp-thu-duc-sap-tai-khoi-cong-126324.html",
+     "ngay": ""
+    },
+    {
+     "ten": "Vietnam+: TP.HCM đặt mục tiêu khép kín Vành đai 2 vào cuối năm 2027",
+     "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-dat-muc-tieu-khep-kin-vanh-dai-2-vao-cuoi-nam-2027-post1129689.vnp",
+     "ngay": "2026"
+    }
+   ],
+   "nhan_neo": "top-right"
+  },
+  {
+   "id": "metro-tdm",
+   "ten": "Metro Thủ Dầu Một đến TP.HCM và depot Hiệp Bình Phước",
+   "loai": "metro",
+   "tt": "chuan-bi",
+   "gan": true,
+   "quy_mo": "Dài khoảng 33,2 km từ ga S5 (phường Bình Dương) đến ga Tao Đàn, 24 ga (11 ga trên cao, 13 ga ngầm). Depot Hiệp Bình Phước khoảng 26,8 ha. Dự án bồi thường, hỗ trợ, tái định cư hơn 36.500 tỉ đồng.",
+   "tien_do": "Kiểm đếm, bồi thường từ tháng 10/2026 đến tháng 2/2027. Dự kiến khởi công tháng 12/2026. Tuyến chạy theo Đại lộ Bình Dương và hành lang Quốc lộ 13, đi qua phường Tam Bình và Hiệp Bình.",
+   "y_nghia": "Theo Tiền Phong, depot Hiệp Bình Phước đặt tại phường Tam Bình và Hiệp Bình. Điểm depot trong OpenStreetMap cách ghim dự án khoảng 1,0 km (đường chim bay). Vị trí các ga chưa được công bố cụ thể nên trang này không vẽ hướng tuyến.",
+   "diem": [
+    106.7307618,
+    10.8589824
+   ],
+   "diem_nhan": "Depot Metro Hiệp Bình Phước",
+   "nguon_diem": "Nominatim / OpenStreetMap",
+   "nguon": [
+    {
+     "ten": "CafeF: Metro Thủ Dầu Một, TP Hồ Chí Minh dự kiến khởi công tháng 12",
+     "url": "https://cafef.vn/metro-thu-dau-mot-tp-ho-chi-minh-du-kien-khoi-cong-thang-12-188261102071129404.chn",
+     "ngay": "02/11/2026"
+    },
+    {
+     "ten": "Tiền Phong: Chi tiết hướng đi dự kiến của tuyến metro nối Thủ Dầu Một với trung tâm TPHCM",
+     "url": "https://tienphong.vn/chi-tiet-huong-di-du-kien-cua-tuyen-metro-noi-thu-dau-mot-voi-trung-tam-tphcm-post1861135.tpo",
+     "ngay": "2026"
+    }
+   ],
+   "nhan_neo": "bottom-right"
+  },
+  {
+   "id": "ql13",
+   "ten": "Mở rộng Quốc lộ 13, cầu Bình Triệu đến ranh Bình Dương cũ",
+   "loai": "duong",
+   "tt": "thi-cong",
+   "gan": true,
+   "quy_mo": "Dài khoảng 5,9 km, mở rộng lên 60 m, 10 đến 14 làn xe, có đường trên cao 4 làn. Tổng vốn gần 21.000 tỉ đồng. Dự án thành phần xây lắp theo hợp đồng BOT khoảng 6.276 tỉ đồng, nhà đầu tư là liên danh CII.",
+   "tien_do": "Khởi công sáng 29/8/2026. Mục tiêu hoàn thành và đưa vào sử dụng năm 2028.",
+   "y_nghia": "Trục cửa ngõ Đông Bắc, nối Thủ Đức với Bình Dương cũ, chạy song song phía tây dự án.",
+   "net": [
+    [
+     106.714381,
+     10.827
+    ],
+    [
+     106.714057,
+     10.837234
+    ],
+    [
+     106.718037,
+     10.842406
+    ],
+    [
+     106.718425,
+     10.848451
+    ],
+    [
+     106.721582,
+     10.853759
+    ],
+    [
+     106.724965,
+     10.862842
+    ],
+    [
+     106.724103,
+     10.865445
+    ],
+    [
+     106.722839,
+     10.867042
+    ],
+    [
+     106.721845,
+     10.867717
+    ],
+    [
+     106.71734,
+     10.868014
+    ],
+    [
+     106.716567,
+     10.868224
+    ]
+   ],
+   "nguon_net": "Nét đường: OpenStreetMap qua OSRM (router.project-osrm.org), đơn giản hoá",
+   "nguon": [
+    {
+     "ten": "Tiền Phong: TPHCM mở rộng hai quốc lộ cửa ngõ, triển khai loạt dự án trọng điểm",
+     "url": "https://tienphong.vn/tphcm-mo-rong-hai-quoc-lo-cua-ngo-trien-khai-loat-du-an-trong-diem-post1872138.tpo",
+     "ngay": "29/08/2026"
+    },
+    {
+     "ten": "Znews: Liên danh CII làm nhà đầu tư mở rộng Quốc lộ 13",
+     "url": "https://znews.vn/lien-danh-cii-lam-nha-dau-tu-mo-rong-quoc-lo-13-post1679871.html",
+     "ngay": "2026"
+    },
+    {
+     "ten": "Báo Đầu tư: Mở rộng Quốc lộ 13 dài khoảng 6 km, tổng mức đầu tư gần 21.000 tỷ đồng",
+     "url": "https://baodautu.vn/tphcm-chot-han-hoan-thanh-boi-thuong-tai-dinh-cu-du-an-mo-rong-quoc-lo-13-d606227.html",
+     "ngay": "2026"
+    },
+    {
+     "ten": "Báo Đầu tư: Hoàn thành đưa vào sử dụng năm 2028",
+     "url": "https://baodautu.vn/tphcm-khoi-cong-mo-rong-quoc-lo-13-vao-quy-iv2026-d606834.html",
+     "ngay": "2026"
+    }
+   ]
+  },
+  {
+   "id": "ql1",
+   "ten": "Quốc lộ 1 (đường Đỗ Mười), đoạn qua Tam Bình",
+   "loai": "duong",
+   "tt": "khai-thac",
+   "gan": true,
+   "quy_mo": "Trục quốc lộ hiện hữu, đoạn từ ngã tư Bình Phước về phía Linh Xuân và Trạm 2. Có nút giao Gò Dưa, điểm cuối của Vành đai 2 đoạn 3.",
+   "tien_do": "Đang khai thác. Trang này chưa tìm thấy dự án mở rộng nào đã duyệt cho đoạn này.",
+   "y_nghia": "Trục đi Đồng Nai, Bến xe Miền Đông mới và Bình Dương, nằm phía bắc dự án.",
+   "net": [
+    [
+     106.724553,
+     10.865404
+    ],
+    [
+     106.726959,
+     10.866673
+    ],
+    [
+     106.735564,
+     10.87105
+    ],
+    [
+     106.741445,
+     10.872221
+    ],
+    [
+     106.752778,
+     10.875861
+    ],
+    [
+     106.754698,
+     10.875961
+    ],
+    [
+     106.75882,
+     10.875163
+    ],
+    [
+     106.762731,
+     10.874015
+    ]
+   ],
+   "nguon_net": "Nét đường: OpenStreetMap qua OSRM (router.project-osrm.org), đơn giản hoá",
+   "nguon": [
+    {
+     "ten": "OpenStreetMap: tên đường Đỗ Mười, số hiệu QL.1 (qua OSRM)",
+     "url": "https://www.openstreetmap.org/",
+     "ngay": ""
+    }
+   ]
+  },
+  {
+   "id": "pvd",
+   "ten": "Đại lộ Phạm Văn Đồng",
+   "loai": "duong",
+   "tt": "khai-thac",
+   "gan": true,
+   "quy_mo": "Trục hiện hữu nối Gò Vấp qua cầu Bình Lợi về Thủ Đức, kết thúc ở giao lộ Kha Vạn Cân, Linh Đông. Là điểm đầu của Vành đai 2 đoạn 3 và điểm cuối của đoạn 2.",
+   "tien_do": "Đang khai thác. Nút giao Vành đai 2 với Phạm Văn Đồng thuộc gói thầu Vành đai 2 đoạn 2, mục tiêu hoàn thành cuối năm 2027.",
+   "y_nghia": "Hướng đi sân bay Tân Sơn Nhất, nằm phía nam dự án.",
+   "net": [
+    [
+     106.703355,
+     10.822927
+    ],
+    [
+     106.705328,
+     10.823434
+    ],
+    [
+     106.717096,
+     10.826591
+    ],
+    [
+     106.720293,
+     10.827612
+    ],
+    [
+     106.72244,
+     10.828934
+    ],
+    [
+     106.733508,
+     10.837665
+    ],
+    [
+     106.735722,
+     10.838673
+    ],
+    [
+     106.742333,
+     10.840395
+    ],
+    [
+     106.743883,
+     10.841119
+    ]
+   ],
+   "nguon_net": "Nét đường: OpenStreetMap qua OSRM (router.project-osrm.org), đơn giản hoá",
+   "nguon": [
+    {
+     "ten": "Vietnam+: Phạm vi nút giao Vành đai 2, Phạm Văn Đồng bàn giao mặt bằng tháng 9/2026",
+     "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-dat-muc-tieu-khep-kin-vanh-dai-2-vao-cuoi-nam-2027-post1129689.vnp",
+     "ngay": "2026"
+    }
+   ]
+  },
+  {
+   "id": "vd2-doan-1-2",
+   "ten": "Vành đai 2, đoạn 1 và đoạn 2 (cầu Phú Hữu đến Phạm Văn Đồng)",
+   "loai": "duong",
+   "tt": "thi-cong",
+   "gan": false,
+   "quy_mo": "Đoạn 1 từ cầu Phú Hữu đến Võ Nguyên Giáp dài khoảng 3,5 km. Đoạn 2 từ Võ Nguyên Giáp đến Phạm Văn Đồng dài khoảng 2,4 km. Giai đoạn đầu ưu tiên tuyến chính 6 làn, lộ giới quy hoạch 67 m.",
+   "tien_do": "4 trên 5 gói thầu xây lắp chính đã khởi công. Gói nút giao Bình Thái dự kiến khởi công tháng 10/2026. Mục tiêu hoàn thành cuối năm 2027.",
+   "y_nghia": "Khi xong cùng đoạn 3, Vành đai 2 khép kín qua khu Thủ Đức cũ.",
+   "nguon": [
+    {
+     "ten": "Vietnam+: TP.HCM đặt mục tiêu khép kín Vành đai 2 vào cuối năm 2027",
+     "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-dat-muc-tieu-khep-kin-vanh-dai-2-vao-cuoi-nam-2027-post1129689.vnp",
+     "ngay": "2026"
+    },
+    {
+     "ten": "CafeLand: Vành đai 2 TP.HCM triển khai 4/5 gói thầu xây lắp chính",
+     "url": "https://cafeland.vn/tin-tuc/tin-vui-cho-ha-tang-tphcm-5-du-an-lon-tang-toc-dau-la-khu-vuc-huong-loi-154185.html",
+     "ngay": "13/08/2026"
+    }
+   ]
+  },
+  {
+   "id": "metro-1",
+   "ten": "Metro số 1 Bến Thành đến Suối Tiên",
+   "loai": "metro",
+   "tt": "khai-thac",
+   "gan": false,
+   "quy_mo": "Dài 19,7 km, 14 ga (3 ga ngầm, 11 ga trên cao), 17 đoàn tàu.",
+   "tien_do": "Khai thác thương mại từ 22/12/2024. Đến hết tháng 10/2026 đã chở hơn 41,5 triệu lượt khách, bình quân khoảng 61.200 lượt mỗi ngày.",
+   "y_nghia": "E-leaflet ghi Ga Metro Thủ Đức cách dự án 8 phút.",
+   "nguon": [
+    {
+     "ten": "Đại biểu Nhân dân: Metro số 1 dần trở thành phương tiện đi lại thường xuyên",
+     "url": "https://daibieunhandan.vn/tp-ho-chi-minh-metro-so-1-dan-tro-thanh-phuong-tien-di-lai-thuong-xuyen-cua-nguoi-dan-10444383.html",
+     "ngay": "11/2026"
+    },
+    {
+     "ten": "KTSG Online: Metro Bến Thành, Suối Tiên thử vận hành 100% công suất",
+     "url": "https://thesaigontimes.vn/?p=1004427",
+     "ngay": ""
+    }
+   ]
+  },
+  {
+   "id": "vd3",
+   "ten": "Vành đai 3, đoạn trên cao nút giao HLD đến Tân Vạn",
+   "loai": "duong",
+   "tt": "sap",
+   "gan": false,
+   "quy_mo": "Đoạn trên cao dài khoảng 17 km, từ nút giao cao tốc TP.HCM, Long Thành, Dầu Giây đến nút giao Tân Vạn. Toàn dự án Vành đai 3 dài hơn 90 km, vốn hơn 75.000 tỉ đồng.",
+   "tien_do": "Ngày 09/11/2026 đạt 99% khối lượng, dự kiến khai thác sau ngày 30/11/2026.",
+   "y_nghia": "Vành đai liên vùng phía đông, nối về Đồng Nai, Bình Dương và cao tốc đi sân bay Long Thành.",
+   "nguon": [
+    {
+     "ten": "Tuổi Trẻ: Vành đai 3 TP.HCM đoạn trên cao sắp thông xe",
+     "url": "https://tuoitre.vn/vanh-dai-3.html",
+     "ngay": "09/11/2026"
+    },
+    {
+     "ten": "CafeLand: Vành đai 3 TP.HCM hơn 90 km, vốn hơn 75.400 tỷ đồng",
+     "url": "https://cafeland.vn/tin-tuc/vanh-dai-3-qua-dong-nai-dat-80-tien-do-nhung-khu-vuc-dang-chu-y-truoc-ngay-thong-xe-154460.html",
+     "ngay": "2026"
+    }
+   ]
+  },
+  {
+   "id": "long-thanh",
+   "ten": "Sân bay quốc tế Long Thành",
+   "loai": "san-bay",
+   "tt": "sap",
+   "gan": false,
+   "quy_mo": "Nhà ga hành khách giai đoạn 1 công suất thiết kế 25 triệu khách mỗi năm.",
+   "tien_do": "ACV dự kiến khai thác thương mại từ 0 giờ ngày 24/12/2026, giai đoạn đầu 20 đến 30 chuyến bay mỗi ngày.",
+   "y_nghia": "E-leaflet ghi 45 phút từ dự án. OSRM đo khoảng 42,7 km đường ô tô.",
+   "nguon": [
+    {
+     "ten": "Tuổi Trẻ: Sân bay Long Thành hoạt động từ ngày 24-12, với 20-30 chuyến bay mỗi ngày",
+     "url": "https://tuoitre.vn/acv.html",
+     "ngay": "19/11/2026"
+    },
+    {
+     "ten": "Vietnam+: Sân bay Long Thành dự kiến đưa vào khai thác thương mại từ ngày 24/12",
+     "url": "https://www.vietnamplus.vn/san-bay-long-thanh-du-kien-dua-vao-khai-thac-thuong-mai-tu-ngay-2412-post1145203.vnp",
+     "ngay": "2026"
+    },
+    {
+     "ten": "Báo Đầu tư: Nhà ga công suất thiết kế 25 triệu hành khách mỗi năm",
+     "url": "https://baodautu.vn/acv-chot-moc-khai-thac-thuong-mai-san-bay-long-thanh-tu-ngay-1122026-d642966.html",
+     "ngay": "2026"
+    }
+   ]
+  }
+ ],
+ "cdt": "E-leaflet CĐT ghi dự án kết nối 3 tuyến metro trong 3 đến 5 phút. Trang này chỉ liệt kê tuyến có nguồn báo chí xác nhận."
+}

@@ -1,0 +1,466 @@
+{
+ "ghi_chu": "Mặt bằng tiện ích tầng 1 theo bản e-leaflet của CĐT (nguồn/mat-bang-tang-1-tien-ich.webp). Toạ độ pts là pixel trên ảnh gốc (w x h), lấy tâm các ô số in sẵn trên ảnh. Hạng mục không có ô số trên ảnh thì pts để trống.",
+ "tang": [
+  {
+   "id": "1",
+   "ten": "Tầng 1",
+   "anh": "img/mat-bang/tang-1-cdt.webp",
+   "w": 1600,
+   "h": 1657,
+   "tieu_de": "Mặt bằng tiện ích tầng 1",
+   "items": [
+    {
+     "so": "01",
+     "ten": "Cổng chào",
+     "pts": [
+      [
+       392,
+       783
+      ]
+     ]
+    },
+    {
+     "so": "02",
+     "ten": "Vườn nhiệt đới",
+     "pts": [
+      [
+       578,
+       746
+      ]
+     ]
+    },
+    {
+     "so": "03",
+     "ten": "Sảnh đón âm thanh",
+     "pts": [
+      [
+       755,
+       1089
+      ]
+     ]
+    },
+    {
+     "so": "04",
+     "ten": "Khu giao hàng",
+     "pts": [
+      [
+       573,
+       1020
+      ]
+     ]
+    },
+    {
+     "so": "05",
+     "ten": "Nghiêm linh đài",
+     "pts": []
+    },
+    {
+     "so": "06",
+     "ten": "Hộp giao hàng thông minh",
+     "pts": [
+      [
+       619,
+       1100
+      ]
+     ]
+    },
+    {
+     "so": "07",
+     "ten": "Quảng trường ánh sáng",
+     "pts": [
+      [
+       751,
+       1343
+      ]
+     ]
+    },
+    {
+     "so": "08",
+     "ten": "Công viên ánh sáng",
+     "pts": [
+      [
+       751,
+       1213
+      ]
+     ]
+    },
+    {
+     "so": "8a",
+     "ten": "Hồ nước nắng mai",
+     "pts": [
+      [
+       742,
+       1259
+      ]
+     ]
+    },
+    {
+     "so": "8b",
+     "ten": "Tường ánh nắng",
+     "pts": [
+      [
+       733,
+       1411
+      ]
+     ]
+    },
+    {
+     "so": "8c",
+     "ten": "Vườn xanh công việc",
+     "pts": [
+      [
+       896,
+       1273
+      ]
+     ]
+    },
+    {
+     "so": "8d",
+     "ten": "Vườn trẻ thơ",
+     "pts": [
+      [
+       981,
+       1313
+      ]
+     ]
+    },
+    {
+     "so": "8e",
+     "ten": "Đường chạy bộ Elite",
+     "pts": [
+      [
+       822,
+       1400
+      ]
+     ]
+    },
+    {
+     "so": "8f",
+     "ten": "Vườn ký ức",
+     "pts": [
+      [
+       620,
+       1289
+      ]
+     ]
+    },
+    {
+     "so": "8g",
+     "ten": "Vườn thư giãn",
+     "pts": [
+      [
+       639,
+       1347
+      ]
+     ]
+    },
+    {
+     "so": "9",
+     "ten": "Trường mầm non Elite",
+     "pts": [
+      [
+       1191,
+       1375
+      ]
+     ]
+    },
+    {
+     "so": "10",
+     "ten": "Khu vui chơi trẻ em",
+     "pts": [
+      [
+       1002,
+       1421
+      ]
+     ]
+    },
+    {
+     "so": "11",
+     "ten": "Vườn BBQ",
+     "pts": [
+      [
+       1450,
+       1380
+      ]
+     ]
+    },
+    {
+     "so": "12",
+     "ten": "Sân cầu lông và pickleball",
+     "pts": [
+      [
+       1410,
+       1220
+      ]
+     ]
+    },
+    {
+     "so": "13",
+     "ten": "Khu thể thao đa năng ngoài trời",
+     "pts": [
+      [
+       1360,
+       1081
+      ]
+     ]
+    },
+    {
+     "so": "14",
+     "ten": "Bãi đậu xe (3 khu A, B và C)",
+     "pts": []
+    },
+    {
+     "so": "14a",
+     "ten": "Khu A: khu đậu xe cổng vào",
+     "pts": [
+      [
+       223,
+       948
+      ]
+     ]
+    },
+    {
+     "so": "14b",
+     "ten": "Khu B: khu đậu xe trước trường mầm non",
+     "pts": [
+      [
+       1390,
+       1431
+      ]
+     ]
+    },
+    {
+     "so": "14c",
+     "ten": "Khu C: khu đậu xe gần sân thể thao",
+     "pts": [
+      [
+       1302,
+       977
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12A",
+   "ten": "Tầng 12A",
+   "anh": "img/mat-bang/tang-12a.jpg",
+   "w": 2008,
+   "h": 2079,
+   "tieu_de": "Mặt bằng tiện ích tầng 12A",
+   "items": [
+    {
+     "so": "21",
+     "ten": "Công viên âm thanh trên cao",
+     "pts": [
+      [
+       976,
+       1337
+      ]
+     ]
+    },
+    {
+     "so": "a",
+     "ten": "Vườn chuông gió",
+     "nhom": "21",
+     "pts": []
+    },
+    {
+     "so": "b",
+     "ten": "Vườn nước và thiên nhiên",
+     "nhom": "21",
+     "pts": []
+    },
+    {
+     "so": "c",
+     "ten": "Vườn tiếng sỏi",
+     "nhom": "21",
+     "pts": []
+    },
+    {
+     "so": "22",
+     "ten": "Công viên ánh sáng trên cao",
+     "pts": [
+      [
+       967,
+       1455
+      ]
+     ]
+    },
+    {
+     "so": "a",
+     "ten": "Vườn bình minh",
+     "nhom": "22",
+     "pts": []
+    },
+    {
+     "so": "b",
+     "ten": "Vườn yoga hoàng hôn",
+     "nhom": "22",
+     "pts": []
+    },
+    {
+     "so": "c",
+     "ten": "Vườn mai và ánh sáng",
+     "nhom": "22",
+     "pts": []
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ten": "Tầng 26",
+   "anh": "img/mat-bang/tang-26.webp",
+   "w": 1280,
+   "h": 1103,
+   "tieu_de": "Mặt bằng tiện ích tầng 26",
+   "items": [
+    {
+     "so": "24",
+     "ten": "Sân thể thao trên cao ngoài trời",
+     "pts": [
+      [
+       106,
+       495
+      ]
+     ]
+    },
+    {
+     "so": "25",
+     "ten": "Vườn xích đu",
+     "pts": [
+      [
+       124,
+       718
+      ]
+     ]
+    },
+    {
+     "so": "26",
+     "ten": "Vườn thảo mộc",
+     "pts": [
+      [
+       110,
+       818
+      ]
+     ]
+    },
+    {
+     "so": "27",
+     "ten": "Vườn đón nắng",
+     "pts": [
+      [
+       252,
+       831
+      ]
+     ]
+    },
+    {
+     "so": "28",
+     "ten": "Hồ bơi đáy kính pha lê trên cao",
+     "pts": []
+    },
+    {
+     "so": "29",
+     "ten": "Sân tắm nắng trên cao",
+     "pts": []
+    },
+    {
+     "so": "30",
+     "ten": "Tiểu đình giọt nước",
+     "pts": []
+    },
+    {
+     "so": "31",
+     "ten": "Hồ thủy lực",
+     "pts": [
+      [
+       826,
+       735
+      ]
+     ]
+    },
+    {
+     "so": "32",
+     "ten": "Hồ bơi trẻ em trên cao và sân chơi nước",
+     "pts": [
+      [
+       792,
+       665
+      ]
+     ]
+    },
+    {
+     "so": "33",
+     "ten": "Khu sauna thượng tầng",
+     "pts": [
+      [
+       592,
+       608
+      ]
+     ]
+    },
+    {
+     "so": "34",
+     "ten": "Phòng thư giãn thượng tầng",
+     "pts": [
+      [
+       454,
+       611
+      ]
+     ]
+    },
+    {
+     "so": "35",
+     "ten": "Vườn bậc thang hoàng hôn",
+     "pts": [
+      [
+       1007,
+       756
+      ]
+     ]
+    },
+    {
+     "so": "36",
+     "ten": "Sân đón nắng trên cao",
+     "pts": [
+      [
+       1035,
+       851
+      ]
+     ]
+    },
+    {
+     "so": "37",
+     "ten": "Võng lưới trên không",
+     "pts": [
+      [
+       1031,
+       1003
+      ]
+     ]
+    },
+    {
+     "so": "38",
+     "ten": "Vườn trà trên không",
+     "pts": [
+      [
+       1167,
+       909
+      ]
+     ]
+    },
+    {
+     "so": "39",
+     "ten": "Vườn BBQ trên cao",
+     "pts": [
+      [
+       1117,
+       749
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

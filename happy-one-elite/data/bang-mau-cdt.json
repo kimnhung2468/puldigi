@@ -1,0 +1,96 @@
+{
+ "be_thap": {
+  "vung": [
+   366,
+   610,
+   408,
+   760
+  ],
+  "che_do": "mean",
+  "mau": "#d3b697",
+  "L": 75.8
+ },
+ "kinh_thap": {
+  "vung": [
+   575,
+   600,
+   640,
+   760
+  ],
+  "che_do": "mean",
+  "mau": "#878c92",
+  "L": 58.1
+ },
+ "tuong_giua": {
+  "vung": [
+   938,
+   560,
+   958,
+   720
+  ],
+  "che_do": "mean",
+  "mau": "#6a5a52",
+  "L": 39.5
+ },
+ "kinh_giua": {
+  "vung": [
+   793,
+   640,
+   860,
+   760
+  ],
+  "che_do": "mean",
+  "mau": "#717479",
+  "L": 48.6
+ },
+ "khung_trang": {
+  "vung": [
+   1444,
+   312,
+   1454,
+   348
+  ],
+  "che_do": "mean",
+  "mau": "#e9e2d4",
+  "L": 90.2
+ },
+ "lam_go": {
+  "vung": [
+   1592,
+   1475,
+   1612,
+   1590
+  ],
+  "che_do": "mean",
+  "mau": "#80624b",
+  "L": 44.0
+ },
+ "nau_xam_de": {
+  "vung": [
+   700,
+   1360,
+   920,
+   1530
+  ],
+  "che_do": "mean",
+  "mau": "#454444",
+  "L": 28.8
+ },
+ "kinh_tang1": {
+  "vung": [
+   790,
+   1630,
+   1100,
+   1690
+  ],
+  "che_do": "mean",
+  "mau": "#796132",
+  "L": 42.6
+ },
+ "goc_tren_cao": {
+  "ghi_chu": "uoc luong, hai goc may khong trung nhau hoan toan",
+  "khung_trang": "#fbe3d5",
+  "cay_mai": "#525531",
+  "be_thap": "#968079"
+ }
+}

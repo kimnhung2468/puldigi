@@ -1,0 +1,101 @@
+{
+ "ghi_chu": "Mau mat chinh theo loai can, rut tu mat bang tang dien hinh CDT (trung vi cac can cung loai). doan = [loai doan, be rong m] theo chieu logia o dau; sau_ban_cong = do sau logia (m). Sinh boi cong-cu/mat-ngoai/mau-mat-can.py.",
+ "mau": {
+  "2BR+": {
+   "doan": [
+    [
+     "logia",
+     3.33
+    ],
+    [
+     "tuong",
+     0.6
+    ],
+    [
+     "kinh",
+     2.21
+    ],
+    [
+     "tuong",
+     0.7
+    ],
+    [
+     "kinh",
+     2.21
+    ],
+    [
+     "tuong",
+     0.61
+    ],
+    [
+     "logia",
+     3.12
+    ]
+   ],
+   "sau_ban_cong": 1.51,
+   "so_can_khop": 3,
+   "so_can": 5,
+   "ghi": "doan la phan giua mat chinh (bo tuong hai dau, tuong hai dau giu theo tung can)"
+  },
+  "1BR+": {
+   "doan": [
+    [
+     "logia",
+     2.97
+    ],
+    [
+     "tuong",
+     0.71
+    ],
+    [
+     "kinh",
+     2.32
+    ]
+   ],
+   "sau_ban_cong": 1.47,
+   "so_can_khop": 2,
+   "so_can": 5,
+   "ghi": "doan la phan giua mat chinh (bo tuong hai dau, tuong hai dau giu theo tung can)"
+  },
+  "2BR": {
+   "doan": [
+    [
+     "logia",
+     3.02
+    ],
+    [
+     "tuong",
+     0.5
+    ],
+    [
+     "kinh",
+     2.21
+    ],
+    [
+     "tuong",
+     0.7
+    ],
+    [
+     "kinh",
+     2.22
+    ]
+   ],
+   "sau_ban_cong": 1.35,
+   "so_can_khop": 13,
+   "so_can": 14,
+   "ghi": "doan la phan giua mat chinh (bo tuong hai dau, tuong hai dau giu theo tung can)"
+  },
+  "1BR": {
+   "doan": [
+    [
+     "logia",
+     3.61
+    ]
+   ],
+   "sau_ban_cong": 1.3,
+   "so_can_khop": 6,
+   "so_can": 6,
+   "ghi": "doan la phan giua mat chinh (bo tuong hai dau, tuong hai dau giu theo tung can)"
+  }
+ }
+}
